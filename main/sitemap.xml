@@ -25,4 +25,16 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kaueprata.com/pt/privacidade.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kaueprata.com/privacy.html"/>
   </url>
+  <url>
+    <loc>https://kaueprata.com/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaueprata.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kaueprata.com/pt/servicos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaueprata.com/services/"/>
+  </url>
+  <url>
+    <loc>https://kaueprata.com/pt/servicos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaueprata.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kaueprata.com/pt/servicos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaueprata.com/services/"/>
+  </url>
 </urlset>

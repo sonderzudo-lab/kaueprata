@@ -160,6 +160,11 @@ a:hover{color:var(--accent)}
   transition:color .2s var(--ease);
 }
 .lab-link:hover{color:var(--accent)}
+.nav-link{
+  font-family:var(--mono);font-size:12px;color:var(--dim);letter-spacing:.08em;
+  transition:color .2s var(--ease);
+}
+.nav-link:hover,.nav-link[aria-current="page"]{color:var(--accent)}
 .lang{display:flex;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.1em}
 .lang-sep{color:var(--sep)}
 .lang-btn{
@@ -439,6 +444,7 @@ a.lang-btn:hover{color:var(--fg)}
   .topnav{gap:14px}
   .theme-toggle{width:30px;height:30px;flex:0 0 30px}
   .theme-toggle::after{inset:-7px}
+  .nav-link{font-size:11px}
   .lab-link{font-size:0}
   .lab-link::after{content:'lab ↗';font-size:11px}
   .hero-inner{padding:120px 20px 96px}
@@ -461,8 +467,11 @@ a.lang-btn:hover{color:var(--fg)}
   .notfound{padding:96px 20px}
   .notfound-theme{top:16px;right:20px}
 }
-@media (max-width:360px){
-  .brand{font-size:11px}
+@media (max-width:420px){
+  .topbar{padding:16px}
   .topnav{gap:12px}
   .lab-link{display:none}
+}
+@media (max-width:360px){
+  .brand{font-size:11px}
 }
