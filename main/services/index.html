@@ -237,6 +237,34 @@
           <div class="tags"><span class="tag">Python</span><span class="tag">SQLAlchemy async</span><span class="tag">React</span><span class="tag">Docker</span></div>
         </article>
 
+        <article class="case" data-reveal>
+          <div class="case-index"><span>case 04 · instagram automation</span><span class="project-status">private</span></div>
+          <div class="case-head"><h3>Balão, a bot that answers a shop's Instagram</h3></div>
+          <p class="case-lede">A dashboard that answers a shop's Instagram comments and DMs through Meta's official API. People who comment get a reply in their DMs, the contact card fills itself in, and the bot pauses when the owner replies herself. Automations start from ready-made templates and can be tested before going live, and a report shows which day and hour the audience shows up most.</p>
+          <div class="architecture" role="img" aria-label="Summary: Meta's official API feeds a FastAPI app with a Redis queue, which stores data in PostgreSQL">
+            <div class="arch-node">Meta API<small>comments and DMs</small></div><span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node">FastAPI + Redis<small>rules and queue</small></div><span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node">PostgreSQL<small>contacts and history</small></div>
+          </div>
+          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/balao-demo-poster.jpg" width="1280" height="720" aria-label="Tour of Balão with simulated Meta and an invented bakery"><source src="/assets/v5/balao-demo.mp4" type="video/mp4"></video><figcaption>65 s tour, simulated Meta and an invented bakery</figcaption></figure>
+          <p class="case-note">Private project. The video uses fictional data.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Docker</span></div>
+        </article>
+
+        <article class="case" data-reveal>
+          <div class="case-index"><span>case 05 · website and sign-up</span><span class="project-status">private</span></div>
+          <div class="case-head"><h3>Inpratica: simulator and company sign-up by link</h3></div>
+          <p class="case-lede">A credit company's website with a payment simulator and a team area. The team creates a unique link per company; the company fills in its forms, partners and documents without an account, at its own pace, and the system shows what's missing. At the end the team downloads everything organized in a .zip, from the phone too.</p>
+          <div class="architecture" role="img" aria-label="Summary: a Next.js site on Cloudflare Pages stores records in D1 and files in R2">
+            <div class="arch-node">Next.js<small>site and team area</small></div><span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node">Cloudflare Pages<small>functions and access</small></div><span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node">D1 + R2<small>records and files</small></div>
+          </div>
+          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/inpratica-demo-poster.jpg" width="1280" height="720" aria-label="Tour of the Inpratica site and team area with fictional companies"><source src="/assets/v5/inpratica-demo.mp4" type="video/mp4"></video><figcaption>74 s tour with fictional companies</figcaption></figure>
+          <p class="case-note">Private project. The video uses fictional data.</p>
+          <div class="tags"><span class="tag">Next.js</span><span class="tag">Cloudflare Pages</span><span class="tag">D1</span><span class="tag">R2</span></div>
+        </article>
+
         <div class="other-projects" data-reveal>
           <h3 class="other-title">more work</h3>
           <article class="project-row">
