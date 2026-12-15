@@ -82,9 +82,9 @@
 </script>
 
 <link rel="preload" href="/assets/v2/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/v5/site.css?v=7">
+<link rel="stylesheet" href="/assets/v5/site.css?v=8">
 <link rel="stylesheet" href="/assets/v5/player.css?v=1">
-<link rel="stylesheet" href="/assets/v5/home.css?v=2">
+<link rel="stylesheet" href="/assets/v5/home.css?v=3">
 <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="home">
@@ -108,6 +108,7 @@
 
 <main id="content">
 <section class="hx" aria-label="Introduction">
+  <div class="hx-bg" data-voxels aria-hidden="true"><canvas></canvas></div>
   <div class="hx-text">
     <p class="hx-who">
       <picture><source srcset="/assets/profile.webp" type="image/webp"><img src="/assets/profile.jpg" alt="" width="44" height="44" decoding="async"></picture>
@@ -120,14 +121,12 @@
       <a class="h-btn" href="mailto:me@kaueprata.com">email</a>
     </div>
   </div>
-  <div class="hx-graph">
-    <svg class="hx-svg" data-hx viewBox="-8 0 556 330" role="img" aria-label="Example of a process running by itself: something arrives, AI checks it, the data is saved and the team is told"><g class="hx-wires"><path class="hx-wire" pathLength="1" d="M90 66 C90 112 210 104 210 150"/><path class="hx-wire" pathLength="1" d="M300 179 C336 179 324 69 360 69"/><path class="hx-wire" pathLength="1" d="M300 179 C336 179 324 291 360 291"/></g><g class="hx-nodes hx-labels"><g class="hx-node"><rect class="hx-ring" x="-4" y="4" width="188" height="66" rx="14"/><rect class="hx-box" x="0" y="8" width="180" height="58" rx="10"/><circle class="hx-led" cx="18" cy="37" r="4"/><text class="hx-t" x="32" y="33"></text><text class="hx-s" x="32" y="51"></text></g><g class="hx-node"><rect class="hx-ring" x="116" y="146" width="188" height="66" rx="14"/><rect class="hx-box" x="120" y="150" width="180" height="58" rx="10"/><circle class="hx-led" cx="138" cy="179" r="4"/><text class="hx-t" x="152" y="175"></text><text class="hx-s" x="152" y="193"></text></g><g class="hx-node"><rect class="hx-ring" x="356" y="36" width="188" height="66" rx="14"/><rect class="hx-box" x="360" y="40" width="180" height="58" rx="10"/><circle class="hx-led" cx="378" cy="69" r="4"/><text class="hx-t" x="392" y="65"></text><text class="hx-s" x="392" y="83"></text></g><g class="hx-node"><rect class="hx-ring" x="356" y="258" width="188" height="66" rx="14"/><rect class="hx-box" x="360" y="262" width="180" height="58" rx="10"/><circle class="hx-led" cx="378" cy="291" r="4"/><text class="hx-t" x="392" y="287"></text><text class="hx-s" x="392" y="305"></text></g></g><circle class="hx-packet" r="4" cx="90" cy="66"/><circle class="hx-packet" r="4" cx="300" cy="179"/><circle class="hx-packet" r="4" cx="300" cy="179"/></svg>
-  </div>
+  <p class="hx-hint"><a class="hx-cue" href="#secoes"><i aria-hidden="true"></i>see the work</a><span class="hx-touch" aria-hidden="true">move the mouse and click the background</span></p>
 </section>
 
 <div class="home-col">
 
-  <nav class="h-box h-tabs" role="tablist" aria-label="Sections">
+  <nav class="h-box h-tabs" id="secoes" role="tablist" aria-label="Sections">
     <a class="h-tab" role="tab" href="#work" data-tab="work" aria-controls="work">work</a>
     <a class="h-tab" role="tab" href="#services" data-tab="services" aria-controls="services">services</a>
     <a class="h-tab" role="tab" href="#about" data-tab="about" aria-controls="about">about</a>
@@ -227,7 +226,7 @@
   </section>
 
   <a class="h-lab" href="/lab/">
-    <span><span class="h-lbl">lab</span>class work and experiments, in a tab of their own</span>
+    <span><span class="h-lbl">lab</span>class work and experiments</span>
     <span class="h-go">kaueprata.com/lab →</span>
   </a>
 
@@ -243,6 +242,7 @@
 
 <script src="/assets/v5/site.js?v=3" defer></script>
 <script src="/assets/v5/player.js?v=1" defer></script>
-<script src="/assets/v5/home.js?v=2" defer></script>
+<script src="/assets/v5/home.js?v=3" defer></script>
+<script type="module" src="/assets/v5/hero-voxels.js?v=2"></script>
 </body>
 </html>
