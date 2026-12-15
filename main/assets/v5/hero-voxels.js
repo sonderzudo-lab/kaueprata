@@ -15,11 +15,13 @@ function start() {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine = matchMedia('(pointer: fine)').matches;
   const small = innerWidth < 760;
-  const NX = small ? 30 : 62;
-  const NZ = small ? 30 : 40;
+  const NX = small ? 26 : 62;
+  const NZ = small ? 34 : 40;
+  // aparelho mais fraco ou celular: 30 quadros por segundo bastam
+  const lowPower = small || (navigator.hardwareConcurrency || 8) <= 4;
+  const frameMs = lowPower ? 1000 / 30 : 0;
   const COUNT = NX * NZ;
 
-  renderer.setPixelRatio(Math.min(devicePixelRatio, small ? 1.5 : 1.75));
   renderer.setClearColor(0x000000, 0);
 
   const scene = new THREE.Scene();
@@ -110,11 +112,12 @@ function start() {
   const fit = () => {
     const w = host.clientWidth, h = host.clientHeight;
     if (!w || !h) return;
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75, Math.sqrt(2.0e6 / (w * h))));
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     const tall = w / h < 1;
-    camera.fov = tall ? 46 : 32;
-    if (tall) { camera.position.set(0, 30, 26); camera.lookAt(0, 0, -2); }
+    camera.fov = tall ? 50 : 32;
+    if (tall) { camera.position.set(0, 21, 11); camera.lookAt(0, 0, -3); }
     else { camera.position.set(-6, 17, 27); camera.lookAt(5, 0, -1); }
     camera.updateProjectionMatrix();
     if (reduce) draw(0);
@@ -181,6 +184,8 @@ function start() {
   let clock = 0, last = 0, running = false, seen = true;
   const loop = (now) => {
     if (!running) return;
+    requestAnimationFrame(loop);
+    if (frameMs && now - last < frameMs - 2) return;
     const dt = Math.min(0.05, (now - last) / 1000 || 0);
     last = now;
     clock += dt;
@@ -190,7 +195,6 @@ function start() {
     }
     while (waves.length && clock - waves[0].t > 3) waves.shift();
     draw(clock);
-    requestAnimationFrame(loop);
   };
   const play = () => {
     const go = seen && !document.hidden && !reduce;
