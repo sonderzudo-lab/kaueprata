@@ -482,3 +482,17 @@ a.lang-btn:hover{color:var(--fg)}
 
 /* troca de pagina suave (chrome e edge) */
 @view-transition{navigation:auto}
+
+/* topo igual nas tres paginas; no celular a marca encolhe para caber numa linha */
+.brand,.nav-link{white-space:nowrap}
+.hero{overflow-x:clip}
+@media (max-width:600px){
+  .brand-tail{display:none}
+  .topnav{gap:12px}
+}
+@media (max-width:360px){
+  .topnav{gap:9px}
+  .nav-link,.lang{font-size:10.5px}
+}
+.topbar{gap:16px}
+@media (max-width:400px){.topnav .nav-link:first-child{display:none}}

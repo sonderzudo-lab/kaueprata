@@ -91,13 +91,8 @@ body.home{background:var(--bg) radial-gradient(circle,var(--line) 1px,transparen
 @media (prefers-reduced-motion:reduce){.h-btn,.h-lab{transition:none}}
 
 /* hero: tela cheia com o campo de voxels atras do texto */
-body.home .home-top{position:relative;z-index:3}
-.hx{position:relative;display:flex;align-items:center;min-height:max(620px,100svh);margin-top:-56px;padding:120px 24px 110px;box-sizing:border-box;overflow:hidden;isolation:isolate}
-.hx-bg{position:absolute;inset:0;z-index:-2;opacity:0;transition:opacity 1.2s var(--ease)}
-.hx-bg.is-on{opacity:1}
-.hx-bg canvas{display:block;width:100%;height:100%}
-/* as bordas do campo somem, nunca aparece a beira do tabuleiro */
-.hx-bg{-webkit-mask-image:radial-gradient(ellipse 75% 70% at 62% 58%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 75% 70% at 62% 58%,#000 40%,transparent 100%)}
+.hx{position:relative;display:flex;align-items:center;min-height:max(620px,100svh);padding:120px 24px 110px;box-sizing:border-box;overflow:hidden;isolation:isolate}
+.hx .hero-canvas{z-index:-2}
 .hx::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;
   background:
     linear-gradient(90deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 78%,transparent) 30%,transparent 62%),
@@ -171,7 +166,6 @@ body.home .home-top{position:relative;z-index:3}
   .hx::before{background:
     linear-gradient(0deg,var(--bg) 6%,color-mix(in srgb,var(--bg) 82%,transparent) 46%,transparent 78%),
     linear-gradient(180deg,color-mix(in srgb,var(--bg) 70%,transparent) 0%,transparent 16%)}
-  .hx-bg{-webkit-mask-image:linear-gradient(180deg,transparent 4%,#000 30%,#000 66%,transparent 96%);mask-image:linear-gradient(180deg,transparent 4%,#000 30%,#000 66%,transparent 96%)}
   .hx-who img{width:58px;height:58px}
   .hx-hint{padding:0 20px;bottom:24px}
 }
@@ -184,7 +178,7 @@ body.home .home-top{position:relative;z-index:3}
 @media (prefers-reduced-motion:reduce){
   .hx-name .wi,.hx-bio,.hx-actions,.hx-who,.hx-hint{animation:none}
   .hx-dot::after,.hx-cue i::after{animation:none}
-  .h-ink,.h-work,.h-thumb img,.hx-bg{transition:none}
+  .h-ink,.h-work,.h-thumb img{transition:none}
   .h-work:hover,.h-work:hover .h-thumb img{transform:none}
   ::view-transition-old(root),::view-transition-new(root){animation:none}
 }

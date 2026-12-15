@@ -82,18 +82,21 @@
 </script>
 
 <link rel="preload" href="/assets/v2/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/v5/site.css?v=8">
+<link rel="stylesheet" href="/assets/v5/site.css?v=10">
 <link rel="stylesheet" href="/assets/v5/player.css?v=1">
-<link rel="stylesheet" href="/assets/v5/home.css?v=4">
+<link rel="stylesheet" href="/assets/v5/home.css?v=5">
 <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="home">
 
 <a class="skip" href="#content">skip to content</a>
 
-<header class="home-top">
-  <span class="brand">k.prata · sonder</span>
+<header class="topbar">
+  <a class="brand" href="/">k.prata<span class="brand-tail"> · sonder</span></a>
   <div class="topnav">
+    <a class="nav-link" href="/#work">work</a>
+    <a class="nav-link" href="/services/">services</a>
+    <a class="nav-link" href="/lab/">lab</a>
     <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme" aria-pressed="false">
       <span class="theme-icon theme-icon-moon" aria-hidden="true"></span>
       <span class="theme-icon theme-icon-sun" aria-hidden="true"></span>
@@ -108,7 +111,7 @@
 
 <main id="content">
 <section class="hx" aria-label="Introduction">
-  <div class="hx-bg" data-voxels aria-hidden="true"><canvas></canvas></div>
+  <div class="hero-canvas" data-waves aria-hidden="true"></div>
   <div class="hx-text">
     <p class="hx-who">
       <picture><source srcset="/assets/profile.webp" type="image/webp"><img src="/assets/profile.jpg" alt="" width="68" height="68" decoding="async"></picture>
@@ -243,6 +246,6 @@
 <script src="/assets/v5/site.js?v=3" defer></script>
 <script src="/assets/v5/player.js?v=1" defer></script>
 <script src="/assets/v5/home.js?v=3" defer></script>
-<script type="module" src="/assets/v5/hero-voxels.js?v=3"></script>
+<script type="module" src="/assets/v5/hero-waves.js?v=2"></script>
 </body>
 </html>

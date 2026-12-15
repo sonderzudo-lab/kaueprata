@@ -60,7 +60,7 @@
 </script>
 
 <link rel="preload" href="/assets/v2/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/v5/site.css?v=8">
+<link rel="stylesheet" href="/assets/v5/site.css?v=10">
 <link rel="stylesheet" href="/assets/v5/player.css?v=1">
 <link rel="stylesheet" href="/assets/v5/services.css?v=5">
 <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
@@ -70,10 +70,11 @@
 <a class="skip" href="#content">pular para o conteúdo</a>
 
 <header class="topbar">
-  <span class="brand"><a href="/pt/">k.prata · sonder</a></span>
+  <a class="brand" href="/pt/">k.prata<span class="brand-tail"> · sonder</span></a>
   <div class="topnav">
+    <a class="nav-link" href="/pt/#trabalhos">trabalhos</a>
     <a class="nav-link" href="/pt/servicos/" aria-current="page">serviços</a>
-    <a class="lab-link" href="/pt/lab/">laboratório ↗</a>
+    <a class="nav-link" href="/pt/lab/">lab</a>
     <button class="theme-toggle" type="button" data-theme-toggle aria-label="Ativar tema claro" aria-pressed="false">
       <span class="theme-icon theme-icon-moon" aria-hidden="true"></span>
       <span class="theme-icon theme-icon-sun" aria-hidden="true"></span>
@@ -88,7 +89,7 @@
 
 <main id="content">
   <section class="hero svc-hero">
-    <div class="hero-canvas" aria-hidden="true"></div>
+    <div class="hero-canvas" data-waves aria-hidden="true"></div>
     <div class="hero-inner">
       <div class="svc-hero-text">
       <p class="kicker" data-reveal>// freelance · automação e desenvolvimento</p>
@@ -370,6 +371,7 @@
 </footer>
 
 <script src="/assets/v5/site.js?v=3" defer></script>
+<script type="module" src="/assets/v5/hero-waves.js?v=2"></script>
 <script src="/assets/v5/player.js?v=1" defer></script>
 <script src="/assets/v5/svc-hero.js?v=2" defer></script>
 </body>
