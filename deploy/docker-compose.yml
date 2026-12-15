@@ -1,0 +1,17 @@
+# kaueprata.com na vps: um caddy so de arquivos estaticos, sem portas abertas.
+# o caddy da instancia araguaia (/opt/garantias-fidc) recebe o https e repassa para ca
+# pela rede garantias-proxy, pelo nome do container.
+services:
+  web:
+    image: caddy:2-alpine
+    container_name: kaueprata-web
+    restart: unless-stopped
+    volumes:
+      - ../main:/srv:ro
+      - ./:/etc/caddy:ro
+    networks: [proxy]
+
+networks:
+  proxy:
+    external: true
+    name: garantias-proxy

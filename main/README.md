@@ -1,7 +1,7 @@
 # kaueprata.com
 
 Meu site pessoal. Uma página só, em HTML, CSS e JavaScript puros: sem
-framework, sem build, sem `package.json`. Publicado na Vercel.
+framework, sem build, sem `package.json`. Roda na vps, num caddy (ver `../deploy`).
 
 ## Como rodar
 

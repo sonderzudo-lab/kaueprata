@@ -73,7 +73,7 @@
 <link rel="preload" href="/assets/v2/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/v5/site.css?v=7">
 <link rel="stylesheet" href="/assets/v5/player.css?v=1">
-<link rel="stylesheet" href="/assets/v5/home.css?v=1">
+<link rel="stylesheet" href="/assets/v5/home.css?v=2">
 <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="home">
@@ -95,33 +95,26 @@
   </div>
 </header>
 
-<main id="content" class="home-col">
-  <section class="h-box h-card" aria-label="Apresentação">
-    <div class="h-id">
-      <picture>
-        <source srcset="/assets/profile.webp" type="image/webp">
-        <img class="h-photo" src="/assets/profile.jpg" alt="Kauê Prata" width="76" height="76" decoding="async">
-      </picture>
-      <div>
-        <h1 class="h-name">Kauê Prata</h1>
-        <p class="h-status">disponível · freela e estágio</p>
-      </div>
-    </div>
-    <p class="h-bio">Automatizo processos com n8n, bots e agentes de IA, e construo o sistema sob medida quando a planilha não dá mais conta. Estudo Data Science &amp; IA no IBMEC.</p>
-    <div class="h-actions">
+<main id="content">
+<section class="hx" aria-label="Apresentação">
+  <div class="hx-text">
+    <p class="hx-who">
+      <picture><source srcset="/assets/profile.webp" type="image/webp"><img src="/assets/profile.jpg" alt="" width="44" height="44" decoding="async"></picture>
+      <span class="hx-dot" aria-hidden="true"></span><span>disponível para freela e estágio</span>
+    </p>
+    <h1 class="hx-name"><span class="w"><span class="wi">Kauê</span></span> <span class="w"><span class="wi">Prata</span></span></h1>
+    <p class="hx-bio">Automatizo processos com n8n, bots e agentes de IA, e construo o sistema sob medida quando a planilha não dá mais conta. Estudo Data Science &amp; IA no IBMEC.</p>
+    <div class="hx-actions">
       <a class="h-btn is-main" href="https://wa.me/5511973833388?text=Oi%20Kau%C3%AA%2C%20vi%20seu%20site%20e%20queria%20um%20or%C3%A7amento" target="_blank" rel="noopener">WhatsApp</a>
       <a class="h-btn" href="mailto:me@kaueprata.com">e-mail</a>
     </div>
-  </section>
+  </div>
+  <div class="hx-graph">
+    <svg class="hx-svg" data-hx viewBox="-8 0 556 330" role="img" aria-label="Exemplo de um processo rodando sozinho: algo chega, a IA avalia, os dados são salvos e a equipe é avisada"><g class="hx-wires"><path class="hx-wire" pathLength="1" d="M90 66 C90 112 210 104 210 150"/><path class="hx-wire" pathLength="1" d="M300 179 C336 179 324 69 360 69"/><path class="hx-wire" pathLength="1" d="M300 179 C336 179 324 291 360 291"/></g><g class="hx-nodes hx-labels"><g class="hx-node"><rect class="hx-ring" x="-4" y="4" width="188" height="66" rx="14"/><rect class="hx-box" x="0" y="8" width="180" height="58" rx="10"/><circle class="hx-led" cx="18" cy="37" r="4"/><text class="hx-t" x="32" y="33"></text><text class="hx-s" x="32" y="51"></text></g><g class="hx-node"><rect class="hx-ring" x="116" y="146" width="188" height="66" rx="14"/><rect class="hx-box" x="120" y="150" width="180" height="58" rx="10"/><circle class="hx-led" cx="138" cy="179" r="4"/><text class="hx-t" x="152" y="175"></text><text class="hx-s" x="152" y="193"></text></g><g class="hx-node"><rect class="hx-ring" x="356" y="36" width="188" height="66" rx="14"/><rect class="hx-box" x="360" y="40" width="180" height="58" rx="10"/><circle class="hx-led" cx="378" cy="69" r="4"/><text class="hx-t" x="392" y="65"></text><text class="hx-s" x="392" y="83"></text></g><g class="hx-node"><rect class="hx-ring" x="356" y="258" width="188" height="66" rx="14"/><rect class="hx-box" x="360" y="262" width="180" height="58" rx="10"/><circle class="hx-led" cx="378" cy="291" r="4"/><text class="hx-t" x="392" y="287"></text><text class="hx-s" x="392" y="305"></text></g></g><circle class="hx-packet" r="4" cx="90" cy="66"/><circle class="hx-packet" r="4" cx="300" cy="179"/><circle class="hx-packet" r="4" cx="300" cy="179"/></svg>
+  </div>
+</section>
 
-  <section class="h-box h-gh" aria-label="Atividade no GitHub">
-    <div class="h-gh-head">
-      <span class="h-lbl">atividade no GitHub · 90 dias</span>
-      <a href="https://github.com/sonderzudo-lab" target="_blank" rel="noopener">github.com/sonderzudo-lab ↗</a>
-    </div>
-    <div class="h-heat" data-heat role="img" aria-label="Atividade pública no GitHub"></div>
-    <p class="h-gh-foot" data-heat-foot></p>
-  </section>
+<div class="home-col">
 
   <nav class="h-box h-tabs" role="tablist" aria-label="Seções">
     <a class="h-tab" role="tab" href="#trabalhos" data-tab="trabalhos" aria-controls="trabalhos">trabalhos</a>
@@ -222,25 +215,23 @@
     </div>
   </section>
 
-  <a class="h-lab" href="https://lab.kaueprata.com/">
+  <a class="h-lab" href="/pt/lab/">
     <span><span class="h-lbl">lab</span>trabalhos de aula e experimentos, numa aba própria</span>
-    <span class="h-go">lab.kaueprata.com →</span>
+    <span class="h-go">kaueprata.com/pt/lab →</span>
   </a>
 
   <footer>
     <p class="h-foot">
       <a href="https://github.com/sonderzudo-lab" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/kauefpg/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://www.99freelas.com.br/user/kaue-prata" target="_blank" rel="noopener">99Freelas</a>
-      <a href="https://www.upwork.com/freelancers/~01c1abe4e35956c937" target="_blank" rel="noopener">Upwork</a>
-      <a href="https://contra.com/kaue_prata_nevy9lwk" target="_blank" rel="noopener">Contra</a>
     </p>
     <p class="h-legal">© 2026 Kauê Prata · São Paulo, BR · <a href="/pt/privacidade.html">Privacidade</a></p>
   </footer>
+</div>
 </main>
 
 <script src="/assets/v5/site.js?v=3" defer></script>
 <script src="/assets/v5/player.js?v=1" defer></script>
-<script src="/assets/v5/home.js?v=1" defer></script>
+<script src="/assets/v5/home.js?v=2" defer></script>
 </body>
 </html>
