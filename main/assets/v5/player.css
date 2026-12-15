@@ -1,0 +1,67 @@
+/* player proprio: so entra quando o js troca os controles do navegador (sem js, fica o nativo) */
+.kp-player{position:relative;background:#0B0C0E;line-height:0;outline:none}
+.kp-player video{display:block;width:100%;height:auto;cursor:pointer}
+.kp-player:focus-visible{box-shadow:inset 0 0 0 2px var(--accent)}
+
+/* botao grande do meio */
+.kp-big{
+  position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;
+  display:grid;place-items:center;padding:0;border-radius:50%;cursor:pointer;
+  border:1px solid rgba(var(--accent-rgb),.9);background:rgba(15,16,18,.62);color:var(--accent);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  box-shadow:0 0 0 0 rgba(var(--accent-rgb),.35);
+  transition:transform .25s var(--ease),opacity .25s var(--ease),background-color .25s var(--ease),box-shadow .4s var(--ease);
+}
+.kp-big svg{width:26px;height:26px;margin-left:4px}
+.kp-player.is-ended .kp-big svg{margin-left:0}
+.kp-big:hover,.kp-big:focus-visible{transform:scale(1.06);background:rgba(15,16,18,.8);box-shadow:0 0 0 10px rgba(var(--accent-rgb),.12)}
+.kp-big:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.kp-player.is-playing .kp-big{opacity:0;transform:scale(.9);pointer-events:none}
+:root[data-theme="light"] .kp-big{background:rgba(251,249,244,.82);border-color:var(--accent)}
+:root[data-theme="light"] .kp-big:hover{background:rgba(251,249,244,.95)}
+
+/* barra de baixo */
+.kp-bar{
+  position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:6px;
+  padding:26px 10px 8px;line-height:1;color:#ECECE9;
+  background:linear-gradient(to top,rgba(8,9,11,.82),rgba(8,9,11,.45) 60%,rgba(8,9,11,0));
+  font-family:var(--mono);font-size:11px;letter-spacing:.04em;
+  transition:opacity .3s var(--ease),transform .3s var(--ease);
+}
+.kp-player.is-fresh .kp-bar{opacity:0;transform:translateY(6px);pointer-events:none}
+.kp-player.is-idle .kp-bar{opacity:0;transform:translateY(6px);pointer-events:none}
+.kp-player.is-idle,.kp-player.is-idle video{cursor:none}
+
+.kp-btn{
+  flex:none;display:grid;place-items:center;width:34px;height:34px;padding:0;border:0;border-radius:4px;
+  background:transparent;color:inherit;cursor:pointer;transition:color .2s var(--ease),background-color .2s var(--ease);
+}
+.kp-btn svg{width:18px;height:18px}
+.kp-btn:hover{color:var(--accent)}
+.kp-btn:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.kp-time{flex:none;min-width:86px;padding:0 6px;color:#C0C0BC;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* linha do tempo */
+.kp-track{position:relative;flex:1;height:22px;cursor:pointer;touch-action:none;outline:none}
+.kp-track::before,.kp-buf,.kp-fill{content:'';position:absolute;left:0;top:50%;height:3px;margin-top:-1.5px;border-radius:2px;transition:height .15s var(--ease),margin .15s var(--ease)}
+.kp-track::before{right:0;background:rgba(236,236,233,.22)}
+.kp-buf{background:rgba(236,236,233,.32);width:0}
+.kp-fill{background:var(--accent);width:0}
+.kp-knob{position:absolute;top:50%;left:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--accent);transform:scale(0);transition:transform .15s var(--ease)}
+.kp-track:hover::before,.kp-track:hover .kp-buf,.kp-track:hover .kp-fill,.kp-track.is-drag::before,.kp-track.is-drag .kp-buf,.kp-track.is-drag .kp-fill{height:5px;margin-top:-2.5px}
+.kp-track:hover .kp-knob,.kp-track.is-drag .kp-knob,.kp-track:focus-visible .kp-knob{transform:scale(1)}
+.kp-track:focus-visible::before{box-shadow:0 0 0 2px rgba(var(--accent-rgb),.55)}
+:root[data-theme="light"] .kp-fill,:root[data-theme="light"] .kp-knob{background:#1EC8E0}
+
+.kp-player:fullscreen{display:flex;align-items:center;background:#000}
+.kp-player:fullscreen video{max-height:100vh;object-fit:contain}
+
+@media (max-width:520px){
+  .kp-big{width:60px;height:60px;margin:-30px 0 0 -30px}
+  .kp-big svg{width:22px;height:22px}
+  .kp-time{min-width:0;font-size:10px}
+  .kp-bar{gap:2px;padding:20px 6px 4px}
+}
+@media (prefers-reduced-motion:reduce){
+  .kp-big,.kp-bar,.kp-knob,.kp-track::before,.kp-buf,.kp-fill{transition:none}
+}

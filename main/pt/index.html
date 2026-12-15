@@ -19,8 +19,8 @@
 <style>html{background:#0F1012}html[data-theme="light"]{background:#F2EFE8}</style>
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zaqxw6ndhu");</script>
 
-<title>Kauê Prata | Desenvolvedor Backend e Dados</title>
-<meta name="description" content="Desenvolvedor backend e de dados em São Paulo. Python, FastAPI, C e Lua. Estudante de Data Science &amp; IA no IBMEC, construindo sistemas que chegam à produção.">
+<title>Kauê Prata | Automação, IA e sistemas</title>
+<meta name="description" content="Automatizo processos com n8n, bots e agentes de IA, e construo sistemas sob medida. Disponível para freela e estágio. Data Science &amp; IA no IBMEC.">
 <meta name="author" content="Kauê Prata">
 <link rel="canonical" href="https://kaueprata.com/pt/">
 <link rel="alternate" hreflang="en" href="https://kaueprata.com/">
@@ -30,8 +30,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kauê Prata">
 <meta property="og:url" content="https://kaueprata.com/pt/">
-<meta property="og:title" content="Kauê Prata | Desenvolvedor Backend e Dados">
-<meta property="og:description" content="Desenvolvedor backend e de dados em São Paulo. Python, FastAPI, C e Lua. Estudante de Data Science &amp; IA no IBMEC, construindo sistemas que chegam à produção.">
+<meta property="og:title" content="Kauê Prata | Automação, IA e sistemas">
+<meta property="og:description" content="Automatizo processos com n8n, bots e agentes de IA, e construo sistemas sob medida. Disponível para freela e estágio. Data Science &amp; IA no IBMEC.">
 <meta property="og:image" content="https://kaueprata.com/assets/og-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -40,8 +40,8 @@
 <meta property="og:locale:alternate" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Kauê Prata | Desenvolvedor Backend e Dados">
-<meta name="twitter:description" content="Desenvolvedor backend e de dados em São Paulo. Python, FastAPI, C e Lua. Estudante de Data Science &amp; IA no IBMEC, construindo sistemas que chegam à produção.">
+<meta name="twitter:title" content="Kauê Prata | Automação, IA e sistemas">
+<meta name="twitter:description" content="Automatizo processos com n8n, bots e agentes de IA, e construo sistemas sob medida. Disponível para freela e estágio. Data Science &amp; IA no IBMEC.">
 <meta name="twitter:image" content="https://kaueprata.com/assets/og-v2.jpg">
 
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -72,17 +72,17 @@
 
 <link rel="preload" href="/assets/v2/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/v5/site.css?v=7">
+<link rel="stylesheet" href="/assets/v5/player.css?v=1">
+<link rel="stylesheet" href="/assets/v5/home.css?v=1">
 <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
 </head>
-<body>
+<body class="home">
 
 <a class="skip" href="#content">pular para o conteúdo</a>
 
-<header class="topbar">
+<header class="home-top">
   <span class="brand">k.prata · sonder</span>
   <div class="topnav">
-    <a class="nav-link" href="/pt/servicos/">serviços</a>
-    <a class="lab-link" href="https://lab.kaueprata.com/">laboratório ↗</a>
     <button class="theme-toggle" type="button" data-theme-toggle aria-label="Ativar tema claro" aria-pressed="false">
       <span class="theme-icon theme-icon-moon" aria-hidden="true"></span>
       <span class="theme-icon theme-icon-sun" aria-hidden="true"></span>
@@ -95,140 +95,152 @@
   </div>
 </header>
 
-<main id="content">
-  <!-- 01 hero -->
-  <section class="hero">
-    <div class="hero-canvas" id="hero-canvas" aria-hidden="true"></div>
-    <div class="hero-inner">
-      <p class="kicker" data-reveal>// sonder</p>
-      <h1 data-reveal>Kauê Prata</h1>
-      <p class="hero-line" data-reveal>Backend, dados e sistemas que chegam à produção.</p>
-      <p class="hero-meta" data-reveal>Data Science &amp; IA, IBMEC São Paulo · Python / FastAPI / C / Lua</p>
-      <a class="hero-cta" data-reveal href="#projetos">ver projetos <span aria-hidden="true">↓</span></a>
-    </div>
-  </section>
-
-  <!-- 02 sobre -->
-  <section class="section" id="sobre">
-    <div class="section-row">
-      <h2 class="section-label" data-reveal>01&nbsp;&nbsp;sobre</h2>
-      <div class="section-body about-grid">
-        <picture class="portrait" data-reveal>
-          <source srcset="/assets/profile.webp" type="image/webp">
-          <img src="/assets/profile.jpg" alt="Kauê Prata" width="200" height="200" loading="lazy" decoding="async">
-        </picture>
-        <div class="about-text">
-          <p class="about-body" data-reveal>Estudo Data Science &amp; IA no IBMEC São Paulo e trabalho como dev backend/full-stack. Gosto de problemas que passam pela aplicação inteira, da modelagem e da API até a interface e o deploy. Quero entender por que um sistema funciona quando deixa o ambiente de desenvolvimento. Prefiro software em produção a demos que prometem.</p>
-          <p class="sonder-note" data-reveal><strong>Sonder</strong> é a ideia de que cada pessoa carrega uma história tão complexa quanto a nossa. Também é o nome que acompanha meus projetos.</p>
-          <p class="about-meta" data-reveal>2º período · São Paulo, BR</p>
-        </div>
+<main id="content" class="home-col">
+  <section class="h-box h-card" aria-label="Apresentação">
+    <div class="h-id">
+      <picture>
+        <source srcset="/assets/profile.webp" type="image/webp">
+        <img class="h-photo" src="/assets/profile.jpg" alt="Kauê Prata" width="76" height="76" decoding="async">
+      </picture>
+      <div>
+        <h1 class="h-name">Kauê Prata</h1>
+        <p class="h-status">disponível · freela e estágio</p>
       </div>
     </div>
-  </section>
-
-  <!-- 03 projetos -->
-  <section class="section" id="projetos">
-    <div class="section-row">
-      <h2 class="section-label" data-reveal>02&nbsp;&nbsp;projetos</h2>
-      <div class="section-body projects">
-        <article class="case" data-reveal>
-          <div class="case-index"><span>case 01 · operação financeira</span><span class="project-status">em produção</span></div>
-          <div class="case-head"><h3>Gestão de garantias FIDC</h3></div>
-          <p class="case-lede">Uma aplicação full-stack para centralizar garantias e registros financeiros de uma operação de fundo de crédito, com rastreabilidade e controle de acesso desde a modelagem até o deploy.</p>
-          <dl class="case-facts">
-            <div class="case-fact"><dt>papel</dt><dd>Desenvolvimento full-stack</dd></div>
-            <div class="case-fact"><dt>desafio</dt><dd>Permissões e trilha de auditoria</dd></div>
-            <div class="case-fact"><dt>ambiente</dt><dd>Docker em VPS Linux</dd></div>
-          </dl>
-          <div class="architecture" role="img" aria-label="Arquitetura resumida: React se comunica com FastAPI, que persiste dados no PostgreSQL">
-            <div class="arch-node">React<small>interface operacional</small></div><span class="arch-arrow" aria-hidden="true">→</span>
-            <div class="arch-node">FastAPI<small>regras e permissões</small></div><span class="arch-arrow" aria-hidden="true">→</span>
-            <div class="arch-node">PostgreSQL<small>dados e auditoria</small></div>
-          </div>
-          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/fidc-demo-poster.jpg" width="1280" height="720" aria-label="Tour pelo sistema de garantias com dados fictícios"><source src="/assets/v5/fidc-demo.mp4" type="video/mp4"></video><figcaption>tour de 57 s com dados fictícios</figcaption></figure>
-          <div class="case-links"><a class="text-link" href="https://demo-garantias.kaueprata.com" target="_blank" rel="noopener">abrir a demo ao vivo, dados fictícios ↗</a></div>
-          <p class="case-note">Sistema privado. A arquitetura foi resumida sem expor cliente, dados operacionais ou regras confidenciais. A demo usa dados fictícios.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">SQLAlchemy async</span><span class="tag">React</span><span class="tag">Docker</span></div>
-        </article>
-
-        <article class="case" data-reveal>
-          <div class="case-index"><span>case 02 · captação e dados</span><span class="project-status">em produção</span></div>
-          <div class="case-head"><h3>Plataforma de Captação e Gestão de Cadastros</h3></div>
-          <p class="case-lede">Fluxo público de cadastro conectado a um painel administrativo, desenhado para dezenas de milhares de registros com dados pessoais e operação compatível com a LGPD.</p>
-          <dl class="case-facts">
-            <div class="case-fact"><dt>entrega</dt><dd>Formulário e painel administrativo</dd></div>
-            <div class="case-fact"><dt>acesso</dt><dd>Magic link e allowlist</dd></div>
-            <div class="case-fact"><dt>operação</dt><dd>Analytics e proteção de dados</dd></div>
-          </dl>
-          <div class="architecture" role="img" aria-label="Arquitetura resumida: Cloudflare protege uma aplicação Next.js na Vercel, conectada ao PostgreSQL">
-            <div class="arch-node">Cloudflare<small>borda e proteção</small></div><span class="arch-arrow" aria-hidden="true">→</span>
-            <div class="arch-node">Next.js / Vercel<small>formulário e painel</small></div><span class="arch-arrow" aria-hidden="true">→</span>
-            <div class="arch-node">PostgreSQL<small>cadastros pessoais</small></div>
-          </div>
-          <p class="case-note">Produto privado. Código, telas e dados reais não são publicados; o recorte mostra apenas decisões técnicas de alto nível.</p>
-          <div class="tags"><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">Vercel</span><span class="tag">LGPD</span></div>
-        </article>
-
-        <div class="other-projects" data-reveal>
-          <h3 class="other-title">outros trabalhos</h3>
-          <article class="project-row">
-            <h3>Content Engine</h3>
-            <p class="project-desc">Pipeline local de vídeo: roteiro com LLM, TTS, alinhamento de legendas e renderização em FFmpeg, orquestrados por Redis.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Ollama</span><span class="tag">FFmpeg</span></div>
-          </article>
-          <article class="project-row">
-            <h3>Scanner de alimentos</h3>
-            <p class="project-desc">PWA para leitura de código de barras e consulta nutricional sobre a API Open Food Facts.</p>
-            <div class="tags"><span class="tag">FastAPI</span><span class="tag">PWA</span></div>
-          </article>
-          <article class="project-row">
-            <h3>Multiplayer em tempo real</h3>
-            <p class="project-desc">Projeto acadêmico com sincronização de estado, combate, unidades com IA e geração procedural de mapa.</p>
-            <div class="tags"><span class="tag">Lua</span><span class="tag">Roblox</span></div>
-          </article>
-        </div>
-      </div>
+    <p class="h-bio">Automatizo processos com n8n, bots e agentes de IA, e construo o sistema sob medida quando a planilha não dá mais conta. Estudo Data Science &amp; IA no IBMEC.</p>
+    <div class="h-actions">
+      <a class="h-btn is-main" href="https://wa.me/5511973833388?text=Oi%20Kau%C3%AA%2C%20vi%20seu%20site%20e%20queria%20um%20or%C3%A7amento" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="h-btn" href="mailto:me@kaueprata.com">e-mail</a>
     </div>
   </section>
 
-  <!-- 04 laboratorio -->
-  <section class="section" id="laboratorio">
-    <div class="section-row">
-      <h2 class="section-label" data-reveal>03&nbsp;&nbsp;laboratório</h2>
-      <div class="section-body">
-        <div class="lab-panel" data-reveal>
-          <p class="lab-kicker">// aprender construindo</p>
-          <h3>Projetos menores, funcionando de verdade.</h3>
-          <p>Exercícios de aula, jogos e experimentos ficam em um espaço separado. Cada um tem sua própria URL para abrir e testar no navegador.</p>
-          <div class="lab-actions">
-            <a class="text-link" href="https://lab.kaueprata.com/">visitar laboratório ↗</a>
+  <section class="h-box h-gh" aria-label="Atividade no GitHub">
+    <div class="h-gh-head">
+      <span class="h-lbl">atividade no GitHub · 90 dias</span>
+      <a href="https://github.com/sonderzudo-lab" target="_blank" rel="noopener">github.com/sonderzudo-lab ↗</a>
+    </div>
+    <div class="h-heat" data-heat role="img" aria-label="Atividade pública no GitHub"></div>
+    <p class="h-gh-foot" data-heat-foot></p>
+  </section>
+
+  <nav class="h-box h-tabs" role="tablist" aria-label="Seções">
+    <a class="h-tab" role="tab" href="#trabalhos" data-tab="trabalhos" aria-controls="trabalhos">trabalhos</a>
+    <a class="h-tab" role="tab" href="#servicos" data-tab="servicos" aria-controls="servicos">serviços</a>
+    <a class="h-tab" role="tab" href="#sobre" data-tab="sobre" aria-controls="sobre">sobre</a>
+  </nav>
+
+  <section class="h-panel" id="trabalhos" role="tabpanel" tabindex="-1">
+    <h2 class="h-panel-title">trabalhos</h2>
+    <div class="h-works">
+      <article class="h-box h-work">
+        <div class="h-row">
+          <button class="h-thumb" type="button" data-video="v-fidc" aria-expanded="false" aria-label="Ver o vídeo do sistema de garantias"><img src="/assets/v5/fidc-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <div class="h-work-body">
+            <h3>Gestão de garantias para FIDC</h3>
+            <p>Carteira, cobertura e auditoria num só lugar.</p>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-fidc" aria-expanded="false">▶ vídeo</button><a href="https://demo-garantias.kaueprata.com" target="_blank" rel="noopener">demo ao vivo ↗</a></span>
           </div>
         </div>
-      </div>
+        <figure class="case-shot" id="v-fidc" hidden><video preload="none" playsinline poster="/assets/v5/fidc-demo-poster.jpg" width="1280" height="720" aria-label="Tour pelo sistema de garantias com dados fictícios"><source src="/assets/v5/fidc-demo.mp4" type="video/mp4"></video><figcaption>tour de 57 s com dados fictícios</figcaption></figure>
+      </article>
+
+      <article class="h-box h-work">
+        <div class="h-row">
+          <button class="h-thumb" type="button" data-video="v-pantheon" aria-expanded="false" aria-label="Ver o vídeo do Pantheon"><img src="/assets/v5/pantheon-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <div class="h-work-body">
+            <h3>Pantheon</h3>
+            <p>Um time de agentes de IA que trabalha com permissões e pede aprovação.</p>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-pantheon" aria-expanded="false">▶ vídeo</button></span>
+          </div>
+        </div>
+        <figure class="case-shot" id="v-pantheon" hidden><video preload="none" playsinline poster="/assets/v5/pantheon-demo-poster.jpg" width="1280" height="720" aria-label="Tour pelo Pantheon com agentes simulados"><source src="/assets/v5/pantheon-demo.mp4" type="video/mp4"></video><figcaption>tour de 71 s com agentes simulados e dados fictícios</figcaption></figure>
+      </article>
+
+      <article class="h-box h-work">
+        <div class="h-row">
+          <button class="h-thumb" type="button" data-video="v-n8n" aria-expanded="false" aria-label="Ver o vídeo do template de lead no n8n"><img src="/assets/v5/n8n-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <div class="h-work-body">
+            <h3>Lead com nota da IA</h3>
+            <p>O contato do site chega com nota, motivo e próximo passo.</p>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-n8n" aria-expanded="false">▶ vídeo</button><a href="https://github.com/sonderzudo-lab/n8n-templates" target="_blank" rel="noopener">código ↗</a></span>
+          </div>
+        </div>
+        <figure class="case-shot" id="v-n8n" hidden><video preload="none" playsinline poster="/assets/v5/n8n-demo-poster.jpg" width="1280" height="720" aria-label="Execução do template de lead no n8n com serviços simulados"><source src="/assets/v5/n8n-demo.mp4" type="video/mp4"></video><figcaption>o template de lead rodando em 61 s: lead quente, dado inválido, IA fora do ar</figcaption></figure>
+      </article>
+
+      <article class="h-box h-work">
+        <div class="h-row">
+          <button class="h-thumb" type="button" data-video="v-balao" aria-expanded="false" aria-label="Ver o vídeo do Balão"><img src="/assets/v5/balao-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <div class="h-work-body">
+            <h3>Balão</h3>
+            <p>O robô que responde comentários e mensagens do Instagram da loja.</p>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-balao" aria-expanded="false">▶ vídeo</button></span>
+          </div>
+        </div>
+        <figure class="case-shot" id="v-balao" hidden><video preload="none" playsinline poster="/assets/v5/balao-demo-poster.jpg" width="1280" height="720" aria-label="Tour pelo Balão com a Meta simulada e uma padaria inventada"><source src="/assets/v5/balao-demo.mp4" type="video/mp4"></video><figcaption>tour de 65 s, Meta simulada e padaria inventada</figcaption></figure>
+      </article>
+
+      <article class="h-box h-work">
+        <div class="h-row">
+          <button class="h-thumb" type="button" data-video="v-inpratica" aria-expanded="false" aria-label="Ver o vídeo da Inpratica"><img src="/assets/v5/inpratica-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <div class="h-work-body">
+            <h3>Inpratica</h3>
+            <p>Simulador de crédito e cadastro de empresas por link.</p>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-inpratica" aria-expanded="false">▶ vídeo</button></span>
+          </div>
+        </div>
+        <figure class="case-shot" id="v-inpratica" hidden><video preload="none" playsinline poster="/assets/v5/inpratica-demo-poster.jpg" width="1280" height="720" aria-label="Tour pelo site e pela área da equipe da Inpratica com empresas fictícias"><source src="/assets/v5/inpratica-demo.mp4" type="video/mp4"></video><figcaption>tour de 74 s com empresas fictícias</figcaption></figure>
+      </article>
+    </div>
+    <p class="h-more"><a href="/pt/servicos/#casos">cada caso em detalhe, com arquitetura →</a></p>
+  </section>
+
+  <section class="h-panel" id="servicos" role="tabpanel" tabindex="-1">
+    <h2 class="h-panel-title">serviços</h2>
+    <div class="h-box h-services">
+      <span class="h-lbl">o que faço</span>
+      <ul class="h-sv">
+        <li><b>Automação com n8n</b><span>Formulário, planilha, CRM, e-mail e WhatsApp conversando, sem copiar e colar.</span></li>
+        <li><b>Agentes de IA</b><span>Leem, classificam e encaminham, com cada ação registrada e custo com teto.</span></li>
+        <li><b>Bots de WhatsApp, Telegram e Instagram</b><span>Respondem, captam o lead e chamam uma pessoa quando precisa.</span></li>
+        <li><b>Sistemas web e APIs</b><span>Painéis e cadastros com login, permissões e trilha de auditoria.</span></li>
+        <li><b>Robôs de navegador</b><span>Coletam dados, preenchem portais e testam o seu site de madrugada.</span></li>
+        <li><b>Sites e landing pages</b><span>Leves, bons no celular, com formulário que cai no seu WhatsApp.</span></li>
+        <li class="is-wide"><b>Cuidado mensal</b><span>Alerta quando um fluxo falha, atualizações e pequenos ajustes inclusos.</span></li>
+      </ul>
+      <a href="/pt/servicos/">escopo, prazos e perguntas →</a>
     </div>
   </section>
 
-  <!-- 05 contato -->
-  <section class="section" id="contato">
-    <div class="section-row">
-      <h2 class="section-label" data-reveal>04&nbsp;&nbsp;contato</h2>
-      <div class="section-body">
-        <p class="contact-line" data-reveal>Aberto a estágio e a projetos freelance de automação, IA e desenvolvimento. <a class="text-link" href="/pt/servicos/">ver serviços →</a></p>
-        <a class="contact-mail" data-reveal href="mailto:me@kaueprata.com">me@kaueprata.com</a>
-        <div class="contact-links" data-reveal>
-          <a href="https://wa.me/5511973833388?text=Oi%20Kau%C3%AA%2C%20vi%20seu%20site%20e%20queria%20um%20or%C3%A7amento" target="_blank" rel="noopener">WhatsApp ↗</a>
-          <a href="https://github.com/sonderzudo-lab" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/kauefpg/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        </div>
-      </div>
+  <section class="h-panel" id="sobre" role="tabpanel" tabindex="-1">
+    <h2 class="h-panel-title">sobre</h2>
+    <div class="h-box h-about">
+      <p>Estudo Data Science &amp; IA no IBMEC São Paulo e trabalho como dev backend e full-stack. Gosto de problemas que passam pela aplicação inteira, da modelagem e da API até a interface e o deploy. Prefiro software em produção a demos que prometem.</p>
+      <p><strong>Sonder</strong> é a ideia de que cada pessoa carrega uma história tão complexa quanto a nossa. Também é o nome que acompanha meus projetos.</p>
+      <p class="h-stack">Python · FastAPI · PostgreSQL · React · Next.js · Docker · n8n · C · Lua</p>
+      <a class="h-btn" href="https://www.linkedin.com/in/kauefpg/" target="_blank" rel="noopener">LinkedIn e currículo ↗</a>
     </div>
   </section>
+
+  <a class="h-lab" href="https://lab.kaueprata.com/">
+    <span><span class="h-lbl">lab</span>trabalhos de aula e experimentos, numa aba própria</span>
+    <span class="h-go">lab.kaueprata.com →</span>
+  </a>
+
+  <footer>
+    <p class="h-foot">
+      <a href="https://github.com/sonderzudo-lab" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/kauefpg/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.99freelas.com.br/user/kaue-prata" target="_blank" rel="noopener">99Freelas</a>
+      <a href="https://www.upwork.com/freelancers/~01c1abe4e35956c937" target="_blank" rel="noopener">Upwork</a>
+      <a href="https://contra.com/kaue_prata_nevy9lwk" target="_blank" rel="noopener">Contra</a>
+    </p>
+    <p class="h-legal">© 2026 Kauê Prata · São Paulo, BR · <a href="/pt/privacidade.html">Privacidade</a></p>
+  </footer>
 </main>
 
-<footer class="footer">
-  <p>© 2026 Kauê Prata · São Paulo, BR · <a href="/pt/privacidade.html">Privacidade</a></p>
-</footer>
-
 <script src="/assets/v5/site.js?v=3" defer></script>
+<script src="/assets/v5/player.js?v=1" defer></script>
+<script src="/assets/v5/home.js?v=1" defer></script>
 </body>
 </html>

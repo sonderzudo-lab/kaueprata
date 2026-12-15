@@ -60,7 +60,8 @@
 
 <link rel="preload" href="/assets/v2/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/v5/site.css?v=7">
-<link rel="stylesheet" href="/assets/v5/services.css?v=3">
+<link rel="stylesheet" href="/assets/v5/player.css?v=1">
+<link rel="stylesheet" href="/assets/v5/services.css?v=5">
 <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
@@ -86,8 +87,9 @@
 
 <main id="content">
   <section class="hero svc-hero">
-    <div class="hero-canvas" id="hero-canvas" aria-hidden="true"></div>
+    <div class="hero-canvas" aria-hidden="true"></div>
     <div class="hero-inner">
+      <div class="svc-hero-text">
       <p class="kicker" data-reveal>// freelance · automation and development</p>
       <h1 data-reveal>Less repetitive work. More systems that run on their own.</h1>
       <p class="hero-line" data-reveal>I automate processes with n8n, bots and AI agents, and build custom software when spreadsheets stop being enough. Written scope and timeline, delivered in stages.</p>
@@ -95,6 +97,17 @@
         <a class="btn" href="mailto:me@kaueprata.com?subject=Project%20inquiry%20-%20automation%2Fdev">get a quote <span aria-hidden="true">→</span></a>
         <a class="hero-cta" href="#work">see the work <span aria-hidden="true">↓</span></a>
       </div>
+      </div>
+      <figure class="svc-run is-done" data-svc-run role="img" aria-label="An automation running by itself: a lead comes in from the website, AI scores it, it is saved to a sheet and the team is notified on WhatsApp." data-reveal>
+        <div class="svc-run-head" aria-hidden="true"><span>workflow · website lead</span><span class="svc-run-live">running</span></div>
+        <ol class="svc-steps" aria-hidden="true">
+          <li class="svc-step is-on"><i class="svc-dot"></i><span>lead came in from the site<small>web form · 09:41</small></span></li>
+          <li class="svc-step is-on"><i class="svc-dot"></i><span>AI scored it 87<small>budget and short deadline · hot</small></span></li>
+          <li class="svc-step is-on"><i class="svc-dot"></i><span>saved to the sheet<small>Google Sheets · row 214</small></span></li>
+          <li class="svc-step is-on"><i class="svc-dot"></i><span>team notified<small>WhatsApp · with the next step</small></span></li>
+        </ol>
+        <div class="svc-run-foot" aria-hidden="true"><span>ran by itself in <strong>1.8 s</strong></span><span>hands-free</span></div>
+      </figure>
     </div>
   </section>
 
@@ -202,7 +215,7 @@
             <div class="arch-node">Agents<small>isolated Docker</small></div><span class="arch-arrow" aria-hidden="true">→</span>
             <div class="arch-node">Log<small>every action audited</small></div>
           </div>
-          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/pantheon-demo-poster.jpg" width="1280" height="720" aria-label="Tour of Pantheon with simulated agents"><source src="/assets/v5/pantheon-demo.mp4" type="video/mp4"></video><figcaption>71 s tour with simulated agents and fictional data</figcaption></figure>
+          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/pantheon-demo-en-poster.jpg" width="1280" height="720" aria-label="Tour of Pantheon with simulated agents"><source src="/assets/v5/pantheon-demo-en.mp4" type="video/mp4"></video><figcaption>71 s tour with simulated agents and fictional data</figcaption></figure>
           <p class="case-note">Personal, private project. I can demo it live on a call; it is the same foundation I use for the agents I deliver.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">Docker</span><span class="tag">LLM</span><span class="tag">Telegram</span></div>
         </article>
@@ -212,7 +225,7 @@
           <div class="case-head"><h3>n8n in production, and ready-made templates</h3></div>
           <p class="case-lede">I run my own n8n in Docker, with ffmpeg, pandas and Whisper baked into the image, wired to the agent orchestrator: a real project queue runs through it. The workflows below are open, tested and ready to import.</p>
           <figure class="case-shot"><picture><source srcset="/assets/v5/n8n-lead.webp" type="image/webp"><img src="/assets/v5/n8n-lead.png" alt="n8n canvas of the lead template: form, validation, AI score, sheet and Telegram alerts" width="1320" height="580" loading="lazy" decoding="async"></picture><figcaption>lead template in the n8n editor</figcaption></figure>
-          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/n8n-demo-poster.jpg" width="1280" height="720" aria-label="Run of the n8n lead template with simulated services"><source src="/assets/v5/n8n-demo.mp4" type="video/mp4"></video><figcaption>61 s run of the lead template: hot lead, invalid data, AI down</figcaption></figure>
+          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/n8n-demo-en-poster.jpg" width="1280" height="720" aria-label="Run of the n8n lead template with simulated services"><source src="/assets/v5/n8n-demo-en.mp4" type="video/mp4"></video><figcaption>61 s run of the lead template: hot lead, invalid data, AI down</figcaption></figure>
           <div class="template-list" data-templates>
             <div class="template-item"><div><strong>Lead intake with AI qualification</strong><span>form → AI scores and classifies → sheet and Telegram alert</span></div><a class="row-link" href="https://github.com/sonderzudo-lab/n8n-templates/tree/main/lead-intake-ai-qualification" target="_blank" rel="noopener">view ↗</a></div>
             <div class="template-item"><div><strong>Price and website change monitor</strong><span>list of URLs → extract the value → alert only on change, with before and after</span></div><a class="row-link" href="https://github.com/sonderzudo-lab/n8n-templates/tree/main/website-price-change-monitor" target="_blank" rel="noopener">view ↗</a></div>
@@ -231,7 +244,7 @@
             <div class="arch-node">FastAPI<small>rules and permissions</small></div><span class="arch-arrow" aria-hidden="true">→</span>
             <div class="arch-node">PostgreSQL<small>data and audit</small></div>
           </div>
-          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/fidc-demo-poster.jpg" width="1280" height="720" aria-label="Walkthrough of the collateral system with fictional data"><source src="/assets/v5/fidc-demo.mp4" type="video/mp4"></video><figcaption>57 s walkthrough with fictional data</figcaption></figure>
+          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/fidc-demo-en-poster.jpg" width="1280" height="720" aria-label="Walkthrough of the collateral system with fictional data"><source src="/assets/v5/fidc-demo-en.mp4" type="video/mp4"></video><figcaption>57 s walkthrough with fictional data</figcaption></figure>
           <div class="case-links"><a class="text-link" href="https://demo-garantias.kaueprata.com" target="_blank" rel="noopener">open the live demo, fictional data ↗</a></div>
           <p class="case-note">Private system. The architecture is summarized without exposing the client, data or confidential rules. The demo runs on fictional data.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">SQLAlchemy async</span><span class="tag">React</span><span class="tag">Docker</span></div>
@@ -246,7 +259,7 @@
             <div class="arch-node">FastAPI + Redis<small>rules and queue</small></div><span class="arch-arrow" aria-hidden="true">→</span>
             <div class="arch-node">PostgreSQL<small>contacts and history</small></div>
           </div>
-          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/balao-demo-poster.jpg" width="1280" height="720" aria-label="Tour of Balão with simulated Meta and an invented bakery"><source src="/assets/v5/balao-demo.mp4" type="video/mp4"></video><figcaption>65 s tour, simulated Meta and an invented bakery</figcaption></figure>
+          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/balao-demo-en-poster.jpg" width="1280" height="720" aria-label="Tour of Balão with simulated Meta and an invented bakery"><source src="/assets/v5/balao-demo-en.mp4" type="video/mp4"></video><figcaption>65 s tour, simulated Meta and an invented bakery</figcaption></figure>
           <p class="case-note">Private project. The video uses fictional data.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Docker</span></div>
         </article>
@@ -260,7 +273,7 @@
             <div class="arch-node">Cloudflare Pages<small>functions and access</small></div><span class="arch-arrow" aria-hidden="true">→</span>
             <div class="arch-node">D1 + R2<small>records and files</small></div>
           </div>
-          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/inpratica-demo-poster.jpg" width="1280" height="720" aria-label="Tour of the Inpratica site and team area with fictional companies"><source src="/assets/v5/inpratica-demo.mp4" type="video/mp4"></video><figcaption>74 s tour with fictional companies</figcaption></figure>
+          <figure class="case-shot"><video controls preload="none" playsinline poster="/assets/v5/inpratica-demo-en-poster.jpg" width="1280" height="720" aria-label="Tour of the Inpratica site and team area with fictional companies"><source src="/assets/v5/inpratica-demo-en.mp4" type="video/mp4"></video><figcaption>74 s tour with fictional companies</figcaption></figure>
           <p class="case-note">Private project. The video uses fictional data.</p>
           <div class="tags"><span class="tag">Next.js</span><span class="tag">Cloudflare Pages</span><span class="tag">D1</span><span class="tag">R2</span></div>
         </article>
@@ -358,5 +371,7 @@
 </footer>
 
 <script src="/assets/v5/site.js?v=3" defer></script>
+<script src="/assets/v5/player.js?v=1" defer></script>
+<script src="/assets/v5/svc-hero.js?v=2" defer></script>
 </body>
 </html>

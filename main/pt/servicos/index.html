@@ -61,7 +61,8 @@
 
 <link rel="preload" href="/assets/v2/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/v5/site.css?v=7">
-<link rel="stylesheet" href="/assets/v5/services.css?v=3">
+<link rel="stylesheet" href="/assets/v5/player.css?v=1">
+<link rel="stylesheet" href="/assets/v5/services.css?v=5">
 <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
@@ -87,8 +88,9 @@
 
 <main id="content">
   <section class="hero svc-hero">
-    <div class="hero-canvas" id="hero-canvas" aria-hidden="true"></div>
+    <div class="hero-canvas" aria-hidden="true"></div>
     <div class="hero-inner">
+      <div class="svc-hero-text">
       <p class="kicker" data-reveal>// freelance · automação e desenvolvimento</p>
       <h1 data-reveal>Menos trabalho repetido. Mais sistema funcionando sozinho.</h1>
       <p class="hero-line" data-reveal>Automatizo processos com n8n, bots e agentes de IA, e construo o sistema sob medida quando a planilha não dá mais conta. Escopo e prazo por escrito, entrega em etapas.</p>
@@ -96,6 +98,17 @@
         <a class="btn" href="https://wa.me/5511973833388?text=Oi%20Kau%C3%AA%2C%20vi%20seu%20site%20e%20queria%20um%20or%C3%A7amento" target="_blank" rel="noopener">pedir orçamento no WhatsApp <span aria-hidden="true">→</span></a>
         <a class="hero-cta" href="#casos">ver casos <span aria-hidden="true">↓</span></a>
       </div>
+      </div>
+      <figure class="svc-run is-done" data-svc-run role="img" aria-label="Exemplo de automação rodando sozinha: o lead chega pelo site, a IA dá uma nota, ele é salvo na planilha e a equipe é avisada no WhatsApp." data-reveal>
+        <div class="svc-run-head" aria-hidden="true"><span>fluxo · lead do site</span><span class="svc-run-live">rodando</span></div>
+        <ol class="svc-steps" aria-hidden="true">
+          <li class="svc-step is-on"><i class="svc-dot"></i><span>lead chegou pelo site<small>formulário · 09:41</small></span></li>
+          <li class="svc-step is-on"><i class="svc-dot"></i><span>IA deu nota 87<small>verba e prazo curto · quente</small></span></li>
+          <li class="svc-step is-on"><i class="svc-dot"></i><span>salvo na planilha<small>Google Sheets · linha 214</small></span></li>
+          <li class="svc-step is-on"><i class="svc-dot"></i><span>equipe avisada<small>WhatsApp · com o próximo passo</small></span></li>
+        </ol>
+        <div class="svc-run-foot" aria-hidden="true"><span>rodou sozinho em <strong>1,8 s</strong></span><span>sem ninguém mexer</span></div>
+      </figure>
     </div>
   </section>
 
@@ -360,5 +373,7 @@
 </footer>
 
 <script src="/assets/v5/site.js?v=3" defer></script>
+<script src="/assets/v5/player.js?v=1" defer></script>
+<script src="/assets/v5/svc-hero.js?v=2" defer></script>
 </body>
 </html>
