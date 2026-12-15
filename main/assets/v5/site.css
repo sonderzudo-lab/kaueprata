@@ -475,3 +475,7 @@ a.lang-btn:hover{color:var(--fg)}
 @media (max-width:360px){
   .brand{font-size:11px}
 }
+.case-shot{margin:0 0 28px;border:1px solid var(--line-strong);border-radius:5px;overflow:hidden;background:var(--surface-raised)}
+.case-shot img,.case-shot video{display:block;width:100%;height:auto}
+.case-shot figcaption{padding:10px 14px;border-top:1px solid var(--line);color:var(--dim);font-family:var(--mono);font-size:11px;letter-spacing:.06em}
+.case-links{display:flex;flex-wrap:wrap;gap:24px;margin:0 0 24px}
