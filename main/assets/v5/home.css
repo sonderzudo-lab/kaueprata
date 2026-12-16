@@ -20,7 +20,7 @@ body.home{background:var(--bg) radial-gradient(circle,var(--line) 1px,transparen
 .h-btn.is-main:hover{filter:brightness(1.08)}
 
 /* abas */
-.h-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:10px;margin-bottom:12px;position:sticky;top:8px;z-index:5}
+.h-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:10px;margin-bottom:12px;position:sticky;top:76px;z-index:5}
 .h-tab{min-height:44px;border:0;border-radius:7px;cursor:pointer;font-family:var(--mono);font-size:13px;background:transparent;color:var(--soft);text-decoration:none;display:flex;align-items:center;justify-content:center}
 .h-tab:hover{color:var(--fg)}
 .h-tab[aria-selected="true"]{background:var(--accent);color:var(--bg)}
@@ -182,3 +182,5 @@ body.home{background:var(--bg) radial-gradient(circle,var(--line) 1px,transparen
   .h-work:hover,.h-work:hover .h-thumb img{transform:none}
   ::view-transition-old(root),::view-transition-new(root){animation:none}
 }
+
+@media (max-width:600px){.h-tabs{top:66px}}

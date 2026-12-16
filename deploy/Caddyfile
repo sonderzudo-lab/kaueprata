@@ -26,6 +26,12 @@
 	}
 	header @assets Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
 
+	# lab desligado por enquanto (ferias), volta tirando estas linhas
+	redir /lab /  302
+	redir /lab/* / 302
+	redir /pt/lab /pt/ 302
+	redir /pt/lab/* /pt/ 302
+
 	# enderecos antigos do lab
 	redir /goiania /lab/analise-ux-goiania/
 	redir /goiania/ /lab/analise-ux-goiania/

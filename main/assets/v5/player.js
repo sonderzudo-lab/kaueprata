@@ -5,8 +5,8 @@
 
   const pt = document.documentElement.lang.toLowerCase().startsWith('pt');
   const L = pt
-    ? { play: 'Tocar vídeo', pause: 'Pausar', replay: 'Ver de novo', mute: 'Tirar o som', unmute: 'Ligar o som', full: 'Tela cheia', exit: 'Sair da tela cheia', seek: 'Posição do vídeo' }
-    : { play: 'Play video', pause: 'Pause', replay: 'Watch again', mute: 'Mute', unmute: 'Unmute', full: 'Full screen', exit: 'Exit full screen', seek: 'Video position' };
+    ? { play: 'Tocar vídeo', pause: 'Pausar', replay: 'Ver de novo', mute: 'Tirar o som', unmute: 'Ligar o som', full: 'Tela cheia', exit: 'Sair da tela cheia', seek: 'Posição do vídeo', volume: 'Volume' }
+    : { play: 'Play video', pause: 'Pause', replay: 'Watch again', mute: 'Mute', unmute: 'Unmute', full: 'Full screen', exit: 'Exit full screen', seek: 'Video position', volume: 'Volume' };
 
   const svg = (d) => `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${d}</svg>`;
   const I = {
@@ -46,7 +46,8 @@
       '<span class="kp-time">0:00 / 0:00</span>' +
       `<div class="kp-track" role="slider" tabindex="0" aria-label="${L.seek}" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">` +
       '<span class="kp-buf"></span><span class="kp-fill"></span><span class="kp-knob"></span></div>' +
-      '<button type="button" class="kp-btn" data-k="mute"></button>' +
+      '<div class="kp-vol"><button type="button" class="kp-btn" data-k="mute"></button>' +
+      `<input class="kp-vol-range" type="range" min="0" max="1" step="0.05" value="1" aria-label="${L.volume}"></div>` +
       '<button type="button" class="kp-btn" data-k="full"></button>';
     box.append(big, bar);
 
@@ -57,6 +58,24 @@
     const fill = bar.querySelector('.kp-fill');
     const buf = bar.querySelector('.kp-buf');
     const knob = bar.querySelector('.kp-knob');
+    // volume: no iphone o volume so muda pelos botoes do aparelho, entao a barra some la
+    const vol = bar.querySelector('.kp-vol-range');
+    const paintVol = () => {
+      const v = video.muted ? 0 : video.volume;
+      vol.value = String(v);
+      vol.style.setProperty('--v', `${v * 100}%`);
+    };
+    video.volume = 0.5;
+    if (video.volume !== 0.5) vol.hidden = true;
+    video.volume = 1;
+    vol.addEventListener('input', () => {
+      const v = Number(vol.value);
+      video.volume = v;
+      video.muted = v === 0;
+      paintVol();
+    });
+    video.addEventListener('volumechange', paintVol);
+    paintVol();
     const canFull = !!(box.requestFullscreen || video.webkitEnterFullscreen);
     if (!canFull) bFull.hidden = true;
 
@@ -126,7 +145,10 @@
       else toggle();
     });
     video.addEventListener('dblclick', fullscreen);
-    bMute.addEventListener('click', () => { video.muted = !video.muted; });
+    bMute.addEventListener('click', () => {
+      if (video.muted && video.volume === 0) video.volume = 0.6;
+      video.muted = !video.muted;
+    });
     bFull.addEventListener('click', fullscreen);
 
     track.addEventListener('pointerdown', (e) => {

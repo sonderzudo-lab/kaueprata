@@ -37,25 +37,4 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kaueprata.com/pt/servicos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kaueprata.com/services/"/>
   </url>
-  <url>
-    <loc>https://kaueprata.com/lab/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kaueprata.com/lab/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kaueprata.com/pt/lab/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaueprata.com/lab/"/>
-  </url>
-  <url>
-    <loc>https://kaueprata.com/pt/lab/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kaueprata.com/lab/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kaueprata.com/pt/lab/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaueprata.com/lab/"/>
-  </url>
-  <url>
-    <loc>https://kaueprata.com/lab/tabuada/</loc>
-  </url>
-  <url>
-    <loc>https://kaueprata.com/lab/analise-ux-goiania/</loc>
-  </url>
-  <url>
-    <loc>https://kaueprata.com/lab/auditoria-heuristica/</loc>
-  </url>
 </urlset>
