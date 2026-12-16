@@ -24,8 +24,8 @@ function start() {
     return {
       point: new THREE.Color(`rgb(${point.join(',')})`),
       accent: new THREE.Color(v('--accent') || '#1EC8E0'),
-      opacity: Number.parseFloat(v('--hero-point-opacity')) || (light ? 0.72 : 0.55),
-      size: (Number.parseFloat(v('--hero-point-size')) || (light ? 0.028 : 0.022)) * (small ? 1.35 : 1),
+      opacity: Math.min(1, (Number.parseFloat(v('--hero-point-opacity')) || (light ? 0.72 : 0.55)) * (light ? 1.15 : 1.45)),
+      size: (Number.parseFloat(v('--hero-point-size')) || (light ? 0.028 : 0.022)) * (small ? 2.2 : 1.8),
     };
   };
   let c = colors();

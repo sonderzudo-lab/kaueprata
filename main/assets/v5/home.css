@@ -101,8 +101,8 @@ body.home{background:var(--bg) radial-gradient(circle,var(--line) 1px,transparen
 .hx-text{position:relative;width:100%;max-width:1120px;margin:0 auto;pointer-events:none}
 .hx-text a,.hx-text button{pointer-events:auto}
 .hx-who{display:flex;align-items:center;gap:12px;margin:0 0 24px;font-family:var(--mono);font-size:12px;color:var(--accent);animation:hx-fade .8s var(--ease) both .2s}
-.hx-who{gap:14px}
-.hx-who img{width:68px;height:68px;border-radius:50%;object-fit:cover;border:2px solid color-mix(in srgb,var(--accent) 55%,transparent);box-shadow:0 0 0 5px color-mix(in srgb,var(--bg) 70%,transparent)}
+.hx-who{gap:18px}
+.hx-who img{width:108px;height:108px;border-radius:50%;object-fit:cover;border:2px solid color-mix(in srgb,var(--accent) 55%,transparent);box-shadow:0 0 0 5px color-mix(in srgb,var(--bg) 70%,transparent)}
 .hx-dot{position:relative;width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
 .hx-dot::after{content:'';position:absolute;inset:-4px;border-radius:50%;border:1px solid var(--accent);opacity:0;animation:hx-ping 2.6s var(--ease) infinite 1.6s}
 .hx-name{margin:0;font-size:clamp(60px,9vw,132px);font-weight:700;letter-spacing:-.045em;line-height:.9;color:var(--fg)}
@@ -166,7 +166,7 @@ body.home{background:var(--bg) radial-gradient(circle,var(--line) 1px,transparen
   .hx::before{background:
     linear-gradient(0deg,var(--bg) 6%,color-mix(in srgb,var(--bg) 82%,transparent) 46%,transparent 78%),
     linear-gradient(180deg,color-mix(in srgb,var(--bg) 70%,transparent) 0%,transparent 16%)}
-  .hx-who img{width:58px;height:58px}
+  .hx-who img{width:84px;height:84px}
   .hx-hint{padding:0 20px;bottom:24px}
 }
 @media (max-width:560px){
