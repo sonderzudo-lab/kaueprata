@@ -74,7 +74,8 @@
 <link rel="stylesheet" href="/assets/v5/site.css?v=11">
 <link rel="stylesheet" href="/assets/v5/player.css?v=2">
 <link rel="stylesheet" href="/assets/v5/home.css?v=7">
-<noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+<noscript><style>.h-work button[data-video]{display:none}.h-work .h-row{grid-template-columns:1fr}[data-reveal]{opacity:1;transform:none}</style></noscript>
+<link rel="stylesheet" href="/assets/v5/previews.css?v=1">
 </head>
 <body class="home">
 
@@ -118,21 +119,22 @@
 <div class="home-col">
 
   <nav class="h-box h-tabs" id="secoes" role="tablist" aria-label="Seções">
-    <a class="h-tab" role="tab" href="#trabalhos" data-tab="trabalhos" aria-controls="trabalhos">trabalhos</a>
-    <a class="h-tab" role="tab" href="#servicos" data-tab="servicos" aria-controls="servicos">serviços</a>
-    <a class="h-tab" role="tab" href="#sobre" data-tab="sobre" aria-controls="sobre">sobre</a>
+    <a class="h-tab" role="tab" href="#trabalhos" id="tab-trabalhos" data-tab="trabalhos" aria-controls="trabalhos">trabalhos</a>
+    <a class="h-tab" role="tab" href="#servicos" id="tab-servicos" data-tab="servicos" aria-controls="servicos">serviços</a>
+    <a class="h-tab" role="tab" href="#sobre" id="tab-sobre" data-tab="sobre" aria-controls="sobre">sobre</a>
   </nav>
 
-  <section class="h-panel" id="trabalhos" role="tabpanel" tabindex="-1">
+  <section class="h-panel" id="trabalhos" role="tabpanel" aria-labelledby="tab-trabalhos" tabindex="-1">
     <h2 class="h-panel-title">trabalhos</h2>
     <div class="h-works">
       <article class="h-box h-work">
         <div class="h-row">
-          <button class="h-thumb" type="button" data-video="v-fidc" aria-expanded="false" aria-label="Ver o vídeo do sistema de garantias"><img src="/assets/v5/fidc-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <button class="h-thumb" type="button" data-video="v-fidc" aria-controls="v-fidc" aria-expanded="false" aria-label="Ver o vídeo do sistema de garantias"><img src="/assets/v5/fidc-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
           <div class="h-work-body">
             <h3>Gestão de garantias para FIDC</h3>
             <p>Carteira, cobertura e auditoria num só lugar.</p>
-            <span class="h-links"><button class="h-play" type="button" data-video="v-fidc" aria-expanded="false">▶ vídeo</button><a href="https://demo-garantias.kaueprata.com" target="_blank" rel="noopener">demo ao vivo ↗</a></span>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-fidc" aria-controls="v-fidc" aria-expanded="false">▶ vídeo</button><a href="https://demo-garantias.kaueprata.com" target="_blank" rel="noopener">demo ao vivo ↗</a></span>
+            <noscript><a href="/assets/v5/fidc-demo.mp4">abrir vídeo: Gestão de garantias para FIDC</a></noscript>
           </div>
         </div>
         <figure class="case-shot" id="v-fidc" hidden><video preload="none" playsinline poster="/assets/v5/fidc-demo-poster.jpg" width="1280" height="720" aria-label="Tour pelo sistema de garantias com dados fictícios"><source src="/assets/v5/fidc-demo.mp4" type="video/mp4"></video><figcaption>tour de 57 s com dados fictícios</figcaption></figure>
@@ -140,11 +142,12 @@
 
       <article class="h-box h-work">
         <div class="h-row">
-          <button class="h-thumb" type="button" data-video="v-pantheon" aria-expanded="false" aria-label="Ver o vídeo do Pantheon"><img src="/assets/v5/pantheon-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <button class="h-thumb" type="button" data-video="v-pantheon" aria-controls="v-pantheon" aria-expanded="false" aria-label="Ver o vídeo do Pantheon"><img src="/assets/v5/pantheon-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
           <div class="h-work-body">
             <h3>Pantheon</h3>
             <p>Um time de agentes de IA que trabalha com permissões e pede aprovação.</p>
-            <span class="h-links"><button class="h-play" type="button" data-video="v-pantheon" aria-expanded="false">▶ vídeo</button></span>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-pantheon" aria-controls="v-pantheon" aria-expanded="false">▶ vídeo</button></span>
+            <noscript><a href="/assets/v5/pantheon-demo.mp4">abrir vídeo: Pantheon</a></noscript>
           </div>
         </div>
         <figure class="case-shot" id="v-pantheon" hidden><video preload="none" playsinline poster="/assets/v5/pantheon-demo-poster.jpg" width="1280" height="720" aria-label="Tour pelo Pantheon com agentes simulados"><source src="/assets/v5/pantheon-demo.mp4" type="video/mp4"></video><figcaption>tour de 71 s com agentes simulados e dados fictícios</figcaption></figure>
@@ -152,23 +155,53 @@
 
       <article class="h-box h-work">
         <div class="h-row">
-          <button class="h-thumb" type="button" data-video="v-n8n" aria-expanded="false" aria-label="Ver o vídeo do template de lead no n8n"><img src="/assets/v5/n8n-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <button class="h-thumb" type="button" data-video="v-n8n" aria-controls="v-n8n" aria-expanded="false" aria-label="Ver o vídeo do template de lead no n8n"><img src="/assets/v5/n8n-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
           <div class="h-work-body">
             <h3>Lead com nota da IA</h3>
             <p>O contato do site chega com nota, motivo e próximo passo.</p>
-            <span class="h-links"><button class="h-play" type="button" data-video="v-n8n" aria-expanded="false">▶ vídeo</button><a href="https://github.com/sonderzudo-lab/n8n-templates" target="_blank" rel="noopener">código ↗</a></span>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-n8n" aria-controls="v-n8n" aria-expanded="false">▶ vídeo</button><a href="https://github.com/sonderzudo-lab/n8n-templates" target="_blank" rel="noopener">código ↗</a></span>
+            <noscript><a href="/assets/v5/n8n-demo.mp4">abrir vídeo: Lead com nota da IA</a></noscript>
           </div>
         </div>
         <figure class="case-shot" id="v-n8n" hidden><video preload="none" playsinline poster="/assets/v5/n8n-demo-poster.jpg" width="1280" height="720" aria-label="Execução do template de lead no n8n com serviços simulados"><source src="/assets/v5/n8n-demo.mp4" type="video/mp4"></video><figcaption>o template de lead rodando em 61 s: lead quente, dado inválido, IA fora do ar</figcaption></figure>
       </article>
 
+      <article class="h-box h-work" id="orla">
+        <div class="h-row">
+          <button class="h-thumb" type="button" data-video="v-orla" aria-controls="v-orla" aria-expanded="false" aria-label="Ver vídeo: Orla · WhatsApp → CRM"><img src="/assets/v5/orla-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <div class="h-work-body">
+            <h3>Orla · WhatsApp → CRM</h3>
+            <p>Duas mensagens, um cadastro. A primeira origem fica salva.</p>
+            <span class="preview-note">30 s · simulação sem áudio</span>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-orla" aria-controls="v-orla" aria-expanded="false">▶ vídeo</button></span>
+            <noscript><a href="/assets/v5/orla-demo.mp4">abrir vídeo: Orla · WhatsApp → CRM</a></noscript>
+          </div>
+        </div>
+        <figure class="case-shot is-silent" id="v-orla" hidden><video controls preload="none" playsinline poster="/assets/v5/orla-demo-poster.jpg" width="1280" height="720" aria-label="Ver vídeo: Orla · WhatsApp → CRM"><source src="/assets/v5/orla-demo.mp4" type="video/mp4"></video><figcaption>O CRM voltou. O reenvio não duplica o contato nem apaga a origem.</figcaption></figure>
+      </article>
+
+      <article class="h-box h-work" id="par-a-par">
+        <div class="h-row">
+          <button class="h-thumb" type="button" data-video="v-par-a-par" aria-controls="v-par-a-par" aria-expanded="false" aria-label="Ver vídeo: Par a par"><img src="/assets/v5/par-a-par-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <div class="h-work-body">
+            <h3>Par a par</h3>
+            <p>Um Pix e duas faturas do mesmo valor. Você decide qual vincular.</p>
+            <span class="preview-note">18 s · simulação sem áudio</span>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-par-a-par" aria-controls="v-par-a-par" aria-expanded="false">▶ vídeo</button></span>
+            <noscript><a href="/assets/v5/par-a-par-demo.mp4">abrir vídeo: Par a par</a></noscript>
+          </div>
+        </div>
+        <figure class="case-shot is-silent" id="v-par-a-par" hidden><video controls preload="none" playsinline poster="/assets/v5/par-a-par-demo-poster.jpg" width="1280" height="720" aria-label="Ver vídeo: Par a par"><source src="/assets/v5/par-a-par-demo.mp4" type="video/mp4"></video><figcaption>Conciliação de um Pix fictício. Nenhum pagamento real.</figcaption></figure>
+      </article>
+
       <article class="h-box h-work">
         <div class="h-row">
-          <button class="h-thumb" type="button" data-video="v-balao" aria-expanded="false" aria-label="Ver o vídeo do Balão"><img src="/assets/v5/balao-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <button class="h-thumb" type="button" data-video="v-balao" aria-controls="v-balao" aria-expanded="false" aria-label="Ver o vídeo do Balão"><img src="/assets/v5/balao-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
           <div class="h-work-body">
             <h3>Balão</h3>
             <p>O robô que responde comentários e mensagens do Instagram da loja.</p>
-            <span class="h-links"><button class="h-play" type="button" data-video="v-balao" aria-expanded="false">▶ vídeo</button></span>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-balao" aria-controls="v-balao" aria-expanded="false">▶ vídeo</button></span>
+            <noscript><a href="/assets/v5/balao-demo.mp4">abrir vídeo: Balão</a></noscript>
           </div>
         </div>
         <figure class="case-shot" id="v-balao" hidden><video preload="none" playsinline poster="/assets/v5/balao-demo-poster.jpg" width="1280" height="720" aria-label="Tour pelo Balão com a Meta simulada e uma padaria inventada"><source src="/assets/v5/balao-demo.mp4" type="video/mp4"></video><figcaption>tour de 65 s, Meta simulada e padaria inventada</figcaption></figure>
@@ -176,11 +209,12 @@
 
       <article class="h-box h-work">
         <div class="h-row">
-          <button class="h-thumb" type="button" data-video="v-inpratica" aria-expanded="false" aria-label="Ver o vídeo da Inpratica"><img src="/assets/v5/inpratica-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
+          <button class="h-thumb" type="button" data-video="v-inpratica" aria-controls="v-inpratica" aria-expanded="false" aria-label="Ver o vídeo da Inpratica"><img src="/assets/v5/inpratica-demo-poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></button>
           <div class="h-work-body">
             <h3>Inpratica</h3>
             <p>Simulador de crédito e cadastro de empresas por link.</p>
-            <span class="h-links"><button class="h-play" type="button" data-video="v-inpratica" aria-expanded="false">▶ vídeo</button></span>
+            <span class="h-links"><button class="h-play" type="button" data-video="v-inpratica" aria-controls="v-inpratica" aria-expanded="false">▶ vídeo</button></span>
+            <noscript><a href="/assets/v5/inpratica-demo.mp4">abrir vídeo: Inpratica</a></noscript>
           </div>
         </div>
         <figure class="case-shot" id="v-inpratica" hidden><video preload="none" playsinline poster="/assets/v5/inpratica-demo-poster.jpg" width="1280" height="720" aria-label="Tour pelo site e pela área da equipe da Inpratica com empresas fictícias"><source src="/assets/v5/inpratica-demo.mp4" type="video/mp4"></video><figcaption>tour de 74 s com empresas fictícias</figcaption></figure>
@@ -189,7 +223,7 @@
     <p class="h-more"><a href="/pt/servicos/#casos">cada caso em detalhe, com arquitetura →</a></p>
   </section>
 
-  <section class="h-panel" id="servicos" role="tabpanel" tabindex="-1">
+  <section class="h-panel" id="servicos" role="tabpanel" aria-labelledby="tab-servicos" tabindex="-1">
     <h2 class="h-panel-title">serviços</h2>
     <div class="h-box h-services">
       <span class="h-lbl">o que faço</span>
@@ -206,7 +240,7 @@
     </div>
   </section>
 
-  <section class="h-panel" id="sobre" role="tabpanel" tabindex="-1">
+  <section class="h-panel" id="sobre" role="tabpanel" aria-labelledby="tab-sobre" tabindex="-1">
     <h2 class="h-panel-title">sobre</h2>
     <div class="h-box h-about">
       <p>Estudo Data Science &amp; IA no IBMEC São Paulo e trabalho como dev backend e full-stack. Gosto de problemas que passam pela aplicação inteira, da modelagem e da API até a interface e o deploy. Prefiro software em produção a demos que prometem.</p>
@@ -229,7 +263,10 @@
 
 <script src="/assets/v5/site.js?v=3" defer></script>
 <script src="/assets/v5/player.js?v=2" defer></script>
-<script src="/assets/v5/home.js?v=3" defer></script>
-<script type="module" src="/assets/v5/hero-waves.js?v=3"></script>
+<script src="/assets/v5/home.js?v=4" defer></script>
+<script type="module">
+if (matchMedia('(min-width:768px) and (prefers-reduced-motion:no-preference)').matches
+    && !navigator.connection?.saveData) import('/assets/v5/hero-waves.js?v=3').catch(() => {});
+</script>
 </body>
 </html>

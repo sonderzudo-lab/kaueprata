@@ -1,0 +1,8 @@
+.h-links a,.h-play{display:inline-flex;align-items:center;min-height:44px}
+.h-panel,.h-work[id]{scroll-margin-top:148px}
+.hx [data-waves]:empty{background:radial-gradient(ellipse at 75% 40%,rgba(var(--accent-rgb),.12),transparent 60%),radial-gradient(circle 1px at center,var(--line-strong) 100%,transparent 0) center/18px 18px}
+.h-work .preview-note{font:11px/1.45 var(--mono);color:var(--muted)}
+.case-shot.is-silent .kp-vol{display:none}
+.project-row .case-shot{grid-column:1/-1;width:min(100%,560px);margin:6px 0 0}
+.project-row .case-shot figcaption{color:var(--soft);letter-spacing:0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.h-work:hover .h-thumb::after{transform:none}}

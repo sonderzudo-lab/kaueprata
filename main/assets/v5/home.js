@@ -34,6 +34,7 @@
       const prev = current;
       current = next;
       if (prev === next) return;
+      if (prev) $$('video', prev).forEach(v => v.pause());
       if (!prev || reduce || !opts.animate) {
         panels.forEach((p) => { p.hidden = p !== next; });
         return;
